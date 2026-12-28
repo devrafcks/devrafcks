@@ -92,12 +92,6 @@ I hold a technical degree in **Internet Informatics** from ETEC Parque Belém. I
   <img src="assets/stack-platforms.svg" alt="Platforms & Hosting" />
 </p>
 
-### Other Skills
-
-<p>
-  <img src="assets/stack-other.svg" alt="Other Skills" />
-</p>
-
 <br/>
 
 <img src="assets/h-stats.svg" width="100%" alt="03. stats()" />
